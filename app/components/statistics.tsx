@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 
 const StatsSection = () => {
   const stats = [
-    { label: 'طالب وطالبة على مستوى قطاع غزة', value: 888 },
+    { label: 'طالب وطالبة على مستوى قطاع غزة', value: 1200 },
     { label: 'مقرات العمل (غزة، الوسطى، خانيونس)', value: 3 },
     { label: 'مدرس وقائم على البرنامج', value: 30 },
   ];

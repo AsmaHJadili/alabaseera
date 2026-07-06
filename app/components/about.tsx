@@ -2,6 +2,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 
+
 const AboutSection = () => {
   return (
     <section className="py-20 bg-white">

@@ -1,9 +1,9 @@
 import Image from "next/image";
-import Navbar  from "./components/navbar/Navbar";
-import HeroSection from "./components/heroSection/HeroSection";
-import StatStatsSection from "./components/Statistics/statistics";
-import Visit from "./components/visits/visit";
-import About from "./components/about/about";
+import Navbar  from "./components/Navbar";
+import HeroSection from "./components/HeroSection";
+import StatStatsSection from "./components/statistics";
+import Visit from "./components/visit";
+import About from "./components/about";
 
 export default function Home() {
   return (

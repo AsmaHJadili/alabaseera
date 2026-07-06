@@ -17,7 +17,7 @@ const Navbar = () => {
         />
       )}
 
-      <nav className="fixed top-4 left-4 right-4 z-50 bg-white/80 backdrop-blur-lg rounded-2xl border border-emerald-100 px-6 py-4 flex items-center justify-center shadow-[0_4px_20px_rgba(0,0,0,0.05)]">
+      <nav className="fixed top-4 left-6 right-6 z-50 bg-white/80 backdrop-blur-lg rounded-2xl border border-emerald-100 px-6 py-4 flex items-center justify-center shadow-[0_4px_20px_rgba(0,0,0,0.05)]">
         
         {/* الشعار */}
         <div className="absolute right-6 flex items-center">
@@ -25,11 +25,11 @@ const Navbar = () => {
         </div>
 
         {/* الروابط */}
-        <ul className="hidden md:flex gap-12 font-medium text-emerald-900/80">
-          <li><Link href="/" className="hover:text-emerald-700 transition">الرئيسية</Link></li>
-          <li><a href="#visit" className="hover:text-emerald-700 transition">الزيارات</a></li>
-          <li><a href="#about"  className="hover:text-emerald-700 transition">من نحن</a></li>
-        </ul>
+        <div className="hidden md:flex gap-12 font-medium text-emerald-900/80">
+          <a href="#HeroSection" className="hover:text-emerald-700 transition">الرئيسية</a>
+          <a href="#visit" className="hover:text-emerald-700 transition">الزيارات</a>
+          <a href="#about"  className="hover:text-emerald-700 transition">من نحن</a>
+        </div>
 
         {/* أيقونة القائمة */}
         <button 

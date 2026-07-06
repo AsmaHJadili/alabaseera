@@ -1,5 +1,6 @@
 import React from 'react';
 
+
 const HeroSection = () => {
   const socialLinks = [
     { icon: '/images/alabaseera_logo.png', url: 'https://www.facebook.com/profile.php?id=61575376809558' },
@@ -11,6 +12,7 @@ const HeroSection = () => {
   return (
     <section className="relative h-screen w-full flex items-center overflow-hidden">
       {/* الصورة والخلفية */}
+      
       <div 
         className="absolute inset-0 bg-cover bg-center blur-[8px] scale-[1.1] z-0"
         style={{ backgroundImage: "url('/images/hero_image.jpeg')" }} 
@@ -46,9 +48,9 @@ const HeroSection = () => {
           بهدف الإسهام في بناء الشخصية الإسلامية الواعية، من خلال ترسيخ العقيدة الصحيحة، 
           وتعزيز الفقه الإسلامي، وتنمية الوعي بالقضية الفلسطينية.
         </p>
-        <button className="bg-emerald-800 hover:bg-[#137756] text-white px-8 py-3 rounded-full font-bold shadow-lg transition-all duration-300">
+        {/* <a href = '#about'className="bg-emerald-800 hover:bg-[#137756] text-white px-8 py-3 rounded-full font-bold shadow-lg transition-all duration-300">
          من نحن ؟
-        </button>
+        </a> */}
       </div>
     </section>
   );
