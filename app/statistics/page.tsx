@@ -3,7 +3,7 @@ import React from 'react';
 import CountUp from 'react-countup';
 import { motion } from 'framer-motion';
 
-const StatsSection = () => {
+const Statistics = () => {
   const stats = [
     { label: 'طالب وطالبة على مستوى قطاع غزة', value: 1200 },
     { label: 'مقرات العمل (غزة، الوسطى، خانيونس)', value: 3 },
@@ -33,4 +33,4 @@ const StatsSection = () => {
   );
 };
 
-export default StatsSection;
+export default Statistics;

@@ -2,10 +2,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 
-
-const AboutSection = () => {
+const About = () => {
   return (
-    <section className="py-20 bg-white">
+    // إضافة min-h-screen لضمان امتداد القسم، وتغيير py-20 لـ py-10 إذا كنت تريد تقليل المساحة العلوية
+   <section className="min-h-[calc(120vh-80px)] py-10 bg-white flex items-center"> 
       <div className="max-w-[1280px] mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
         
         {/* جانب النص */}
@@ -19,11 +19,9 @@ const AboutSection = () => {
             من نحن؟
           </h2>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-           برنامج علمي تأسيسي، جاء استجابة للحاجة الملحة في واقع ما بعد حرب الإبادة، بهدف الإسهام في بناء الشخصية الإسلامية الواعية، من خلال ترسيخ العقيدة الصحيحة، وتعزيز الفقه الإسلامي، وتنمية الوعي بالقضية الفلسطينية، والارتقاء بالأخلاق والقيم الإسلامية؛ بما يسهم في إعداد جيل أكثر وعيا بدينه، وأقدر على فهم واقعه، والقيام بمسؤوليته تجاه
-
-قضيته .
-
-ويقوم المشروع على شراكة تكاملية بين وزارة الأوقاف والشؤون الدينية - غزة، واتحاد حياة غزة، وائتلاف مآذن بما يعزز توحيد الجهود العلمية والدعوية.
+            برنامج علمي تأسيسي، جاء استجابة للحاجة الملحة في واقع ما بعد حرب الإبادة، بهدف الإسهام في بناء الشخصية الإسلامية الواعية، من خلال ترسيخ العقيدة الصحيحة، وتعزيز الفقه الإسلامي، وتنمية الوعي بالقضية الفلسطينية، والارتقاء بالأخلاق والقيم الإسلامية؛ بما يسهم في إعداد جيل أكثر وعيا بدينه، وأقدر على فهم واقعه، والقيام بمسؤوليته تجاه قضيته.
+            <br /><br />
+            ويقوم المشروع على شراكة تكاملية بين وزارة الأوقاف والشؤون الدينية - غزة، واتحاد حياة غزة، وائتلاف مآذن بما يعزز توحيد الجهود العلمية والدعوية.
           </p>
           <button className="text-emerald-700 font-bold border-b-2 border-emerald-600 hover:text-emerald-900 transition-colors">
             اقرأ المزيد عن رؤيتنا →
@@ -40,7 +38,7 @@ const AboutSection = () => {
           <img 
             src="/images/visits/visit3.jpeg" 
             alt="فريق العمل" 
-            className="rounded-3xl shadow-2xl w-full h-[400px] object-cover"
+            className="rounded-3xl shadow-2xl w-full h-auto max-h-[500px] object-cover"
           />
         </motion.div>
         
@@ -49,4 +47,4 @@ const AboutSection = () => {
   );
 };
 
-export default AboutSection;
+export default About;

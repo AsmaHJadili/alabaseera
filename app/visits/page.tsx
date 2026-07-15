@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 const Visit = () => {
   return (
-    <section className="py-20 bg-gray-50">
+    <section className="pt-32 pb-20 bg-gray-50">
       <div className="max-w-[1280px] mx-auto px-6">
         <h2 className="text-4xl font-bold text-emerald-900 mb-12 text-center">الزيارة الأخيرة</h2>
 

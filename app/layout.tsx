@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Amiri, Geist_Mono } from "next/font/google";
 
 import "./globals.css";
+import Navbar from "./navbar/page";
 
 const amiri = Amiri({
   variable: "--font-amiri",
@@ -31,6 +32,7 @@ export default function RootLayout({
       className={`${amiri.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-amiri">
+        <Navbar></Navbar>
         {children}
       </body>
     </html>

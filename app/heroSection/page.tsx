@@ -1,5 +1,5 @@
+import Link from 'next/dist/client/link';
 import React from 'react';
-
 
 const HeroSection = () => {
   const socialLinks = [
@@ -12,10 +12,9 @@ const HeroSection = () => {
   return (
     <section className="relative h-screen w-full flex items-center overflow-hidden">
       {/* الصورة والخلفية */}
-      
       <div 
         className="absolute inset-0 bg-cover bg-center blur-[8px] scale-[1.1] z-0"
-        style={{ backgroundImage: "url('/images/hero_image.jpeg')" }} 
+        style={{ backgroundImage: "url('/images/image1.jpg')" }} 
       />
       <div className="absolute inset-0 bg-emerald-900/10 z-10" />
 
@@ -48,9 +47,13 @@ const HeroSection = () => {
           بهدف الإسهام في بناء الشخصية الإسلامية الواعية، من خلال ترسيخ العقيدة الصحيحة، 
           وتعزيز الفقه الإسلامي، وتنمية الوعي بالقضية الفلسطينية.
         </p>
-        {/* <a href = '#about'className="bg-emerald-800 hover:bg-[#137756] text-white px-8 py-3 rounded-full font-bold shadow-lg transition-all duration-300">
+       
+        <Link
+        href="/about">
+          <button className="bg-emerald-800 hover:bg-[#137756] text-white px-8 py-3 rounded-full font-bold shadow-lg transition-all duration-300">
          من نحن ؟
-        </a> */}
+        </button>
+        </Link>
       </div>
     </section>
   );
