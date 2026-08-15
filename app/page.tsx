@@ -8,9 +8,9 @@ export default function Home() {
   return (
     <div dir="rtl" className="min-h-screen bg-[#FDFBF7]">
       <HeroSection />
-      <About />
-      <Statistics />
-      <Footer />
+      {/* <About />
+      <Statistics /> */}
+      
     </div>
   );
 }

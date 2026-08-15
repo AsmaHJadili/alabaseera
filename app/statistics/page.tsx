@@ -11,9 +11,9 @@ const Statistics = () => {
   ];
 
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-white max-auto">
       {/* تأكد من إضافة grid-cols-1 md:grid-cols-3 هنا */}
-      <div className="max-w-[1280px] mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+      <div className="max-w-[1280px] mx-auto px-6 grid grid-cols-1 md:grid-cols-3  gap-10 text-center">
         {stats.map((stat, index) => (
           <motion.div 
             key={index}

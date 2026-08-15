@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
-import { Amiri, Geist_Mono } from "next/font/google";
+import { Cairo, Geist_Mono } from "next/font/google";
 
 import "./globals.css";
 import Navbar from "./navbar/page";
+import Footer from "./footer/page";
 
-const amiri = Amiri({
-  variable: "--font-amiri",
-  subsets: ["arabic"],
-  weight: ["400", "700"],
+const cairo = Cairo({
+  subsets: ['arabic'],
+  weight: ['400', '700'],
+  variable: '--font-cairo',
 });
 
 const geistMono = Geist_Mono({
@@ -29,11 +30,12 @@ export default function RootLayout({
     <html
       lang="ar"
       dir="rtl"
-      className={`${amiri.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${cairo.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-amiri">
-        <Navbar></Navbar>
+      <body className="min-h-full flex flex-col font-sans" style={{ fontFamily: 'var(--font-cairo), sans-serif' }}>
+        <Navbar/>
         {children}
+        <Footer/>
       </body>
     </html>
   );
